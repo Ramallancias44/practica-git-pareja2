@@ -2,5 +2,7 @@ const boton = document.querySelector("#saludar");
 const mensaje = document.querySelector("#mensaje");
 
 boton.addEventListener("click", () => {
-  mensaje.textContent = "¡Hola! Esta web también se construye revisando el equipo";
+
+  mensaje.textContent = "¡Bienvenidas y bienvenidos¡ Construimos esta web revisando en equipo";
+
 });
